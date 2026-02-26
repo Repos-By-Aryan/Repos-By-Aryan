@@ -1,5 +1,15 @@
-## Hi there 👋
 
+Hi 👋 I'm Aryan Kumar.
+
+Software Engineer at Accenture passionate about scalable systems and problem solving.
+
+Focus Areas:
+
+Data Structures & Algorithms
+
+Backend Engineering
+
+System Design
 <!--
 **Repos-By-Aryan/Repos-By-Aryan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
